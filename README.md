@@ -2,7 +2,7 @@
 
 **Projet de Fin de Module — Master Science des Données et Systèmes Intelligents (SDSI — Semestre 1)**  
 **Université Sidi Mohamed Ben Abdellah — Faculté des Sciences et Techniques de Fès (FST Fès)**  
-- **Réalisé par** : Youssef EL HAMMOUMI  
+- **Réalisé par** : Youssef EL HAMMOUMI  ,Youness Houssaini
 
 ---
 
@@ -77,3 +77,8 @@ python -m src.tactical_fit
 python -m src.generate_report
 python -m src.build_final_report
 ```
+
+## Contributions
+
+- Repository maintainer: Houssaini Youness
+- Original project: Youssef El Hammoumi
